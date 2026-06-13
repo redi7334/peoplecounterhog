@@ -1,0 +1,16 @@
+# ---------------------------------------------------------------------------
+# requirements.txt
+# ---------------------------------------------------------------------------
+# Install everything with:
+#     pip install -r requirements.txt
+# ---------------------------------------------------------------------------
+
+# Web interface: turns the Python script into a page in the browser.
+streamlit>=1.30
+
+# OpenCV: HOG descriptor + the default pre-trained pedestrian SVM,
+# plus video reading and writing.
+opencv-python>=4.8.0
+
+# Numerical arrays used internally by OpenCV.
+numpy>=1.24
